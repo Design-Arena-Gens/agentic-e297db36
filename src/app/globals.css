@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --gradient-start: 15 23 42;
+  --gradient-end: 2 6 23;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(
+    circle at top left,
+    rgb(var(--gradient-start)) 0%,
+    rgb(var(--gradient-end)) 60%
+  );
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 0.4rem;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background-color: rgba(226, 232, 240, 0.35);
+}
